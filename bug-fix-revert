@@ -1,14 +1,28 @@
-Pull request verification (verified 2026-12-21)
+TASK 3 — BUG-FIX / PULL REQUEST VERIFICATION
+Repository: https://github.com/WajidSherazi110/cssc.uop-py
+Pull request: undefined
 
-Repository: WajidSherazi110/cssc.uop-py
-Pull request URL: https://github.com/WajidSherazi110/cssc.uop-py/pull/1
-Pull request number: 1
-Title: Merge bug-fix-typo into main
-State: closed
-Merged: true
-Head: WajidSherazi110:bug-fix-typo
-Base: WajidSherazi110:main
-Changed files: 1
-Merge commit: 403c332eea0461b708032ca85f9d27ecfe9baf0a
+cURL command to retrieve the actual public pull request record:
+curl -s https://api.github.com/repos/WajidSherazi110/cssc.uop-py/pulls/1
 
-Important: This PR was created from a branch in the same repository, not from a fork. It does not satisfy a Coursera requirement that specifically checks a forked source repository or a curl terminal transcript.
+Verified GitHub API facts:
+{
+  "number": 1,
+  "title": "Merge bug-fix-typo into main",
+  "state": "closed",
+  "merged": true,
+  "head": {
+    "label": undefined,
+    "ref": undefined,
+    "repo": null
+  },
+  "base": {
+    "label": undefined,
+    "ref": undefined,
+    "repo": null
+  },
+  "merge_commit_sha": "403c332eea0461b708032ca85f9d27ecfe9baf0a",
+  "changed_files": 1
+}
+
+Important: The pull request source is a branch in the same repository, not a fork. This is a verified GitHub API record, not a terminal transcript, and it does not prove a forked source repository or a revert operation.
