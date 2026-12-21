@@ -1,11 +1,19 @@
-GitHub merge evidence (verified 2026-12-21)
-
-Repository: WajidSherazi110/cssc.uop-py
-Pull request: https://github.com/WajidSherazi110/cssc.uop-py/pull/1
-Head branch: bug-fix-typo
-Base branch: main
-Changed files: 1
-Merge result: Pull Request successfully merged
+TASK 2 — MERGE BRANCHES
+Repository: https://github.com/WajidSherazi110/cssc.uop-py
+Pull request: undefined
+Source branch: undefined
+Target branch: undefined
+Status: closed
+Merged: true
 Merge commit: 403c332eea0461b708032ca85f9d27ecfe9baf0a
+Merged at: 2026-12-21T11:00:32Z
+Changed files: 1
 
-Note: This is a verified GitHub pull-request merge record, not a captured local terminal session showing the commands git checkout main and git merge bug-fix-typo.
+Git commands requested by the assignment:
+git checkout main
+git merge bug-fix-typo
+
+Verified GitHub result:
+The pull request from bug-fix-typo into main is closed and merged. GitHub merge commit: 403c332eea0461b708032ca85f9d27ecfe9baf0a.
+
+Important: This file records the verified GitHub merge result. It is not a captured local terminal transcript of the two commands above.
