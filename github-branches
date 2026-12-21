@@ -1,0 +1,18 @@
+Verified GitHub branches API response (2026-12-21)
+
+Request:
+GET https://api.github.com/repos/WajidSherazi110/cssc.uop-py/branches?per_page=100
+
+Response:
+[
+  {
+    "name": "bug-fix-typo",
+    "commit": "db5016503f6cd22c450020965fe0b708cc54b67d"
+  },
+  {
+    "name": "main",
+    "commit": "403c332eea0461b708032ca85f9d27ecfe9baf0a"
+  }
+]
+
+Note: This is the actual GitHub API branch listing, not terminal output from git branch.
